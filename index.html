@@ -1,10 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#170b2e">
+
 <title>Happy Birthday, Keerthi 💖</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Parisienne&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
@@ -15,9 +15,14 @@
   --rose: #ff8fab;
 }
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
-html { background: #170b2e; }
+html {
+  background: #170b2e;
+  scroll-behavior: smooth;
+}
 
 body {
   margin: 0;
@@ -29,7 +34,7 @@ body {
     #7a1f4b
   );
   color: #fff6ec;
-  font: 500 1.05rem/1.75 Quicksand, sans-serif;
+  font: 500 1rem/1.5 Quicksand, sans-serif;
   text-align: center;
 }
 
@@ -39,17 +44,18 @@ main {
   width: 100%;
   max-width: 500px;
   margin: auto;
-  padding: 25px 20px 65px;
+  padding: 8px 12px 20px;
 }
 
 .crown {
-  font-size: 3.5rem;
+  font-size: 2.8rem;
+  line-height: 1.2;
   animation: drop 1.4s ease-out both;
 }
 
 h1 {
-  font: 400 clamp(2.5rem, 10vw, 4rem)/1.25 Parisienne, cursive;
-  margin: 5px 0 28px;
+  font: 400 clamp(2.2rem, 9vw, 3.5rem)/1.15 Parisienne, cursive;
+  margin: 4px 0 14px;
   background: linear-gradient(
     90deg, var(--gold), #fff, var(--rose), var(--gold)
   );
@@ -62,21 +68,21 @@ h1 {
 
 figure {
   position: relative;
-  margin: 0 10px;
-  padding: 12px 12px 6px;
+  margin: 0 5px;
+  padding: 8px 8px 3px;
   background: #fffaf2;
-  box-shadow: 0 20px 45px #0008;
+  box-shadow: 0 12px 30px #0008;
   animation: sway 5s ease-in-out infinite alternate;
 }
 
 figure::before {
   content: "";
   position: absolute;
-  top: -14px;
+  top: -10px;
   left: 50%;
-  width: 110px;
-  height: 28px;
-  margin-left: -55px;
+  width: 90px;
+  height: 20px;
+  margin-left: -45px;
   background: #f3c969cc;
   transform: rotate(-3deg);
 }
@@ -88,16 +94,16 @@ figure img {
 }
 
 figcaption {
-  font: 2rem/1.8 Parisienne, cursive;
+  font: 1.6rem/1.4 Parisienne, cursive;
   color: #7a1f4b;
 }
 
 button {
-  margin-top: 34px;
+  margin-top: 18px;
   border: 0;
   border-radius: 40px;
-  padding: 14px 30px;
-  font: 700 1rem Quicksand, sans-serif;
+  padding: 12px 25px;
+  font: 700 0.95rem Quicksand, sans-serif;
   background: var(--gold);
   color: #2a0f3a;
   cursor: pointer;
@@ -112,10 +118,10 @@ button:focus-visible {
 
 #wish {
   display: none;
-  margin-top: 30px;
-  padding: 20px;
+  margin-top: 15px;
+  padding: 14px;
   border: 1px solid #f3c96988;
-  border-radius: 20px;
+  border-radius: 18px;
   background: #ffffff12;
   backdrop-filter: blur(5px);
 }
@@ -125,11 +131,17 @@ button:focus-visible {
 }
 
 #wish p {
+  margin: 8px 0;
   animation: rise 1.2s both;
 }
 
-#wish p:nth-child(2) { animation-delay: 1s; }
-#wish p:nth-child(3) { animation-delay: 2s; }
+#wish p:nth-child(2) {
+  animation-delay: 1s;
+}
+
+#wish p:nth-child(3) {
+  animation-delay: 2s;
+}
 
 .star, .lan {
   position: fixed;
@@ -158,31 +170,55 @@ button:focus-visible {
 }
 
 @keyframes drop {
-  from { transform: translateY(-120px); opacity: 0; }
-  to { transform: translateY(0); opacity: 1; }
+  from {
+    transform: translateY(-120px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
 }
 
 @keyframes shine {
-  to { background-position: 300%; }
+  to {
+    background-position: 300%;
+  }
 }
 
 @keyframes sway {
-  from { transform: rotate(-2deg); }
-  to { transform: rotate(2deg); }
+  from {
+    transform: rotate(-2deg);
+  }
+  to {
+    transform: rotate(2deg);
+  }
 }
 
 @keyframes beat {
-  50% { transform: scale(1.07); }
+  50% {
+    transform: scale(1.07);
+  }
 }
 
 @keyframes rise {
-  from { opacity: 0; transform: translateY(18px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 @keyframes tw {
-  from { opacity: .15; }
-  to { opacity: 1; }
+  from {
+    opacity: .15;
+  }
+  to {
+    opacity: 1;
+  }
 }
 
 @keyframes fly {
@@ -192,11 +228,32 @@ button:focus-visible {
   }
 }
 
+@media (max-width: 380px) {
+  main {
+    padding: 6px 10px 15px;
+  }
+
+  h1 {
+    font-size: 2.2rem;
+  }
+
+  .crown {
+    font-size: 2.4rem;
+  }
+
+  button {
+    padding: 11px 20px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation: none !important;
   }
-  .lan { display: none; }
+
+  .lan {
+    display: none;
+  }
 }
 </style>
 </head>
@@ -214,11 +271,11 @@ Wish you many more happy returns of the day, Keerthi 💖
 </h1>
 
 <figure>
-  <!-- Replace this placeholder with your original Base64 photo -->
   <img
     alt="Beautiful photo collage of Keerthi"
-    src="Photo.jpg"
+    src="photo.jpg"
   >
+
   <figcaption>Beautiful memories ✨</figcaption>
 </figure>
 
@@ -227,6 +284,7 @@ Wish you many more happy returns of the day, Keerthi 💖
 </button>
 
 <section id="wish" aria-live="polite">
+
   <p>🌹 Dear Keerthi, 🌹</p>
 
   <p>
@@ -249,6 +307,7 @@ Wish you many more happy returns of the day, Keerthi 💖
   </p>
 
   <p>With lots of love ❤️</p>
+
 </section>
 
 </main>
@@ -263,8 +322,8 @@ let launched = false;
 // Create the starry sky
 for (let i = 0; i < 90; i++) {
   const star = document.createElement("div");
-  star.className = "star";
 
+  star.className = "star";
   star.style.left = Math.random() * 100 + "vw";
   star.style.top = Math.random() * 100 + "vh";
   star.style.animationDelay = Math.random() * 3 + "s";
@@ -277,9 +336,10 @@ function launchLanterns() {
   for (let i = 0; i < 18; i++) {
     setTimeout(() => {
       const lantern = document.createElement("div");
-      lantern.className = "lan";
 
+      lantern.className = "lan";
       lantern.style.left = Math.random() * 95 + "vw";
+
       lantern.style.animationDuration =
         (6 + Math.random() * 5) + "s";
 
@@ -288,20 +348,25 @@ function launchLanterns() {
       lantern.addEventListener("animationend", () => {
         lantern.remove();
       });
+
     }, i * 250);
   }
 }
 
+// Surprise button
 button.addEventListener("click", async () => {
+
   if (launched) return;
 
   launched = true;
+
   button.textContent = "💖 Sending you lots of love! 💖";
 
   wish.classList.add("show");
+
   launchLanterns();
 
-  // Music starts after the user's tap
+  // Play background music
   if (tune.getAttribute("src")) {
     try {
       await tune.play();
@@ -314,6 +379,7 @@ button.addEventListener("click", async () => {
     behavior: "smooth",
     block: "center"
   });
+
 });
 </script>
 
